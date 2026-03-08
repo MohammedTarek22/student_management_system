@@ -1,0 +1,22 @@
+{
+    "mohammed": {
+        "password": "87ba97ed9475401ceef43cc108d369b75b45b3aebcd8096fb798de796b9c216f",
+        "role": "USER"
+    },
+    "hamada": {
+        "password": "87ba97ed9475401ceef43cc108d369b75b45b3aebcd8096fb798de796b9c216f",
+        "role": "USER"
+    },
+    "hamdy": {
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "role": "USER"
+    },
+    "hamed": {
+        "password": "888df25ae35772424a560c7152a1de794440e0ea5cfee62828333a456a506e05",
+        "role": "USER"
+    },
+    "mamdouh": {
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "role": "USER"
+    }
+}
